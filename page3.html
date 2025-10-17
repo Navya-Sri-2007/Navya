@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Friends & Messages</title>
+<style>
+  body {
+    background: url('image9.jpg') no-repeat center center/cover;
+    font-family: 'Arial', sans-serif;
+    color: #fff;
+    text-align: center;
+    min-height: 100vh;
+    padding: 40px 20px;
+  }
+
+  body::before {
+    content: "";
+    position: absolute;
+    top: 0; left: 0;
+    width: 100%; height: 100%;
+    /* background: rgba(188, 243, 244, 0.5); */
+    z-index: -1;
+  }
+
+  .friends h2 {
+    font-size: 2rem;
+    margin-bottom: 30px;
+    color: #ffdf00;
+  }
+
+  .friend-list {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 25px;
+  }
+
+  .friend {
+    width: 160px;
+    text-align: center;
+  }
+
+  .friend input {
+    display: none;
+  }
+
+  .friend label {
+    display: block;
+    cursor: pointer;
+  }
+
+  .friend img {
+    width: 120px;
+    height: 120px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 3px solid #fff;
+    margin-bottom: 8px;
+  }
+
+  .friend p {
+    margin-top: 5px;
+    font-weight: bold;
+    color: #f6dcdc;
+  }
+
+  .message {
+    display: none;
+    background: rgba(255, 223, 0, 0.15);
+    border: 1px solid #ffdf00;
+    border-radius: 10px;
+    padding: 10px;
+    font-size: 14px;
+    margin-top: 8px;
+    color: #fff;
+  }
+
+  .friend input:checked + label + .message {
+    display: block;
+  }
+</style>
+</head>
+<body>
+  <p>click on the images</p>
+
+<section class="friends">
+  <!-- <h2>Friends & Their Wishes 💛</h2> -->
+  <div class="friend-list">
+
+    <div class="friend">
+      <input type="checkbox" id="f1">
+      <label for="f1">
+        <img src="image3.jpg" alt="">
+        <button>Loki</button>
+      </label>
+      <div class="message">Bava… inter lo nuv lekapothe Ila ippudu vunde vadne kaadhu. Mugguram kasli chesina thita panulu gurtucheskuntu navvukuntu vunta. Naaku telsu mana bond ilane vuntadhi ani anukuntunna. Vundipora eppudu inka maathone 💞</div>
+    </div>
+
+    <div class="friend">
+      <input type="checkbox" id="f2">
+      <label for="f2">
+        <img src="image6.jpg" alt="">
+        <button>Akhi</button>
+      </label>
+      <div class="message">Happiest Birthday Abhuluu!🥰🤗 thank you for being🥹</div>
+    </div>
+
+    <div class="friend">
+      <input type="checkbox" id="f3">
+      <label for="f3">
+        <img src="image4.jpg" alt="">
+        <button>Eshu</button>
+      </label>
+      <div class="message">Bava....asalu nenu inter akkada enduku join ayyano telidhu kani join ayyaka naku akkada nachindi enti ante manafrdship eera enduko raa telidhu nitho time asalu telidhylu  manasu chala happy ga vuntadhi life lo ee lotu vundadhu nenu ninnu chala chala miss avvuthara roju inter days malli eppudu eppudu vasthai ani chala waiting asalu really miss you bava🥺❣</div>
+    </div>
+
+    <div class="friend">
+      <input type="checkbox" id="f4">
+      <label for="f4">
+        <img src="image5.jpg" alt="Friend 4">
+        <button>Shannu</button>
+      </label>
+      <div class="message">Abhiiiiii....njm cheppalantee meru  na life ki oka turning point anipistundhii.....Mee laga manchiga frendship chese frnds nak life tym lo dorakaru .... Nuv ilagee manchi manchi matalu cheptuuuu nannu oka manchi frnd laga agree chestav ani anukuntunnaa... Mer okavela na life lo lekapothe nen kachitanga regret avtha abhi ...mek nacchani pani emaina cheste crct cheskodaniki cheppandi kani vodhileyakandi plz ..😒 enduko theledu gani mer natho unte I will do my best anipistundhi ♥ netho ee frendship eppatiki Ilane undalani njmga korukuntunna ...❤‍🩹</div>
+    </div>
+
+    <div class="friend">
+      <input type="checkbox" id="f5">
+      <label for="f5">
+        <img src="image7.jpg" alt="">
+        <button>Jaanu</button>
+      </label>
+      <div class="message">First of all congratulations.....🤝✨You already started to be successful in your life...☺Wish you Many More happy returns of the day Abhiiiii...🥳✨ Nee gurinchi anukunedhi entante nee life lo nuv chaala cheyali anukunnav koni thelsu koni Thelidhu anukoo....Nuv anukunavati annintilo  manchiga success avvi  life long Happy gaa☺ undaali ani korukuntuna....🤗</div>
+    </div>
+
+    <div class="friend">
+      <input type="checkbox" id="f6">
+      <label for="f6">
+        <img src="image10.jpg" alt="">
+        <button>Navya</button>
+      </label>
+      <div class="message">Nijam chepali ante nen mana inter college lo vere option leka join aiya miru naku parichayam kakamundhe it's completely different but once parichayam aiyaka nen inter college lo undadaniki you people became One of the reason.Especially Abhi  you are very very very special that happened to me.Vision college ki nen deniki aina thanks chepali ante definitely mimalni parichayam chesinanduke cheptha.I still don't remember how our journey started but it's very beautiful with all emotions.I hope you are doing good being well.Lets continue this journey without destination and I'm very thankful for your time 💞.Nen mimalni chaala miss avuthuna but it's okay for now🩵.<a href="page4.html">FINALLY...</a>(see this)many more happy returns bavaaa🥰💖</div>
+    </div>
+
+  </div>
+</section>
+
+
+</body>s
+</html>
+     

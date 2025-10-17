@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Happy Birthday!</title>
+  <style>
+    html {
+      scroll-behavior: smooth; /* smooth scrolling */
+    }
+
+    body {
+      margin: 0;
+      font-family: "Poppins", sans-serif;
+      color: white;
+      text-align: center;
+    }
+
+    /* SECTION 1: Full Background (Your Face) */
+    .hero {
+      background-image: url('image1.jpg'); /* 🔹 your full-face photo path */
+      background-size: contain;
+      background-repeat: no-repeat;
+      background-position: center;
+      background-color: black; /* fallback color */
+      height: 100vh; /* full screen */
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      flex-direction: column;
+    }
+
+    .hero h1 {
+      font-size: 50px;
+      text-shadow: 3px 3px 8px black;
+    }
+
+    .hero p {
+      font-size: 20px;
+      text-shadow: 2px 2px 5px black;
+    }
+
+    /* SECTION 2: Friends Section */
+    .friends-section {
+      min-height: 100vh;
+      background: linear-gradient(to bottom, #000000, #1a1a1a);
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      align-items: center;
+      gap: 40px;
+      padding: 60px 20px;
+    }
+
+    .friend {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      width: 150px;
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+    }
+
+    .friend img {
+      width: 120px;
+      height: 120px;
+      border-radius: 50%;
+      object-fit: cover;
+      border: 3px solid white;
+      box-shadow: 0 0 15px white;
+    }
+
+    .friend p {
+      margin-top: 10px;
+      font-size: 18px;
+      text-shadow: 1px 1px 3px black;
+    }
+
+    .friend:hover {
+      transform: scale(1.1);
+      box-shadow: 0 0 20px #ff66cc;
+    }
+
+    /* SECTION 3: Footer or Ending Message */
+    .footer {
+      background: #000;
+      padding: 50px 20px;
+      font-size: 22px;
+    }
+
+  </style>
+</head>
+<body>
+
+  <!-- SECTION 1 -->
+  <section class="hero">
+    <h1>🎉 Happy Birthday! 🎂</h1>
+    <p>Scroll down to see all your lovely friends 💕</p>
+  </section>
+
+  <!-- SECTION 2 -->
+  <section class="friends-section">
+    <div class="friend">
+      <img src="friend1.jpg" alt="Friend 1">
+      <p>Best Friend 💖</p>
+    </div>
+    <div class="friend">
+      <img src="friend2.jpg" alt="Friend 2">
+      <p>College Buddy 🎓</p>
+    </div>
+    <div class="friend">
+      <img src="friend3.jpg" alt="Friend 3">
+      <p>Childhood Pal 🧒</p>
+    </div>
+    <div class="friend">
+      <img src="friend4.jpg" alt="Friend 4">
+      <p>Crazy Partner 😜</p>
+    </div>
+    <div class="friend">
+      <img src="friend5.jpg" alt="Friend 5">
+      <p>Forever Buddy 💫</p>
+    </div>
+  </section>
+
+  <!-- SECTION 3 -->
+  <section class="footer">
+    <p>With love from all your friends 💝</p>
+  </section>
+
+</body>
+</html>
